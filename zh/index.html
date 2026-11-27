@@ -1,0 +1,164 @@
+---
+layout: page
+title: 闫冰｜人工智能与化学研究
+lang: zh-Hans
+translation_key: home
+helper: false
+permalink: /zh/
+description: 闫冰（Bing Yan），纽约大学计算机科学博士候选人、麻省理工学院化学博士。研究流匹配与连续潜空间推理、分子构象生成、化学文献综合、催化反应机理和实验电催化。
+reviewed: '2026-11-27'
+selected_papers:
+  - title: 'ReasonFlow: Flow Matching that Thinks Step by Step'
+    venue: Findings of EMNLP 2026
+    summary: 用中间推理步骤监督流匹配的连续潜空间轨迹，从思维链示例中学习，并在推断时通过潜空间积分生成答案。评测涵盖算术、逻辑推理和化学。
+  - title: 'EVA-Flow: Learning Shared Chemistry for Unified Environment-Aware Molecular Conformation Generation'
+    venue: TMLR 2026
+    summary: 用统一的生成模型学习真空、水溶液、蛋白质口袋和晶体中的分子构象，研究不同环境之间如何共享化学知识。
+  - title: 'AskChem: Claim-Centered Infrastructure for Chemistry Literature Synthesis'
+    venue: EMNLP 2026 System Demonstrations
+    summary: 以文献中的具体结论为检索单元，将结论关联到来源论文及证据位置，帮助研究者查找、核对和综合化学文献。
+  - title: Inconsistency of LLMs in Molecular Representations
+    venue: Digital Discovery 2025
+    summary: 同一个分子写成 SMILES 或 IUPAC 名称时，大语言模型会给出相同预测吗？我们分别评估预测的一致性与准确率，研究分子表示方式对化学任务的影响。
+  - title: 'CatScore: Evaluating Asymmetric Catalyst Design at High Efficiency'
+    venue: Digital Discovery 2024
+    summary: 根据底物与候选催化剂预测不对称烯烃氢化的产物选择性，为催化剂筛选与设计提供可比较的评价方法。
+  - title: Electrochemical Activation of C-C Bonds through Mediated Hydrogen Atom Transfer Reactions
+    venue: ChemSusChem 2022
+    summary: 通过介导的氢原子转移实现电化学碳—碳键活化，并研究模型化合物、苯乙烯低聚物和聚苯乙烯的氧化断裂。
+  - title: Mixed Electron-Proton Conductors Enable Spatial Separation of Bond Activation and Charge Transfer in Electrocatalysis
+    venue: JACS 2019
+    summary: 利用混合电子—质子导体，在空间上分离氢气活化与电荷转移界面，研究界面传输如何参与电催化反应。
+---
+
+<div class="zh-home">
+  <section class="hero">
+    <img class="hero-photo" src="https://avatars.githubusercontent.com/u/32602403?v=4" alt="闫冰（Bing Yan）" width="200" height="200">
+    <div class="hero-text">
+      <h1 class="name">闫冰 <span lang="en">Bing Yan</span></h1>
+      <p class="affil">
+        <strong>纽约大学计算机科学博士候选人</strong><br>
+        <strong>麻省理工学院化学博士</strong>
+      </p>
+      <div class="quicklinks">
+        <a class="btn" href="{{ '/cv/Bing_Yan_CV.pdf' | relative_url }}">简历（英文）</a>
+        <a class="btn" href="https://scholar.google.com/citations?hl=en&user=337w9-V_WxIC&view_op=list_works&sortby=pubdate">Google Scholar</a>
+        <a class="btn" href="{{ site.orcid_url }}" rel="me">ORCID</a>
+        <a class="btn" href="https://github.com/bingyan4science">GitHub</a>
+        <a class="btn" href="{{ site.linkedin_url }}" rel="me">LinkedIn</a>
+        <a class="btn" href="https://x.com/bingyan4science">X</a>
+        <details class="email-reveal">
+          <summary class="btn">联系邮箱</summary>
+          <span class="email-addr">{{ site.email }}</span>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section prose" id="about">
+    <h2 class="section-title">简介</h2>
+    <p>我的研究结合机器学习与实验化学，探索分子结构和反应环境如何决定化学反应性。我开发能够从不完整观测中学习的模型，区分相互竞争的解释，并选择能够检验这些解释的实验，最终用于设计催化剂和反应条件。</p>
+    <p>我在纽约大学的导师是 <a href="https://www.kyunghyuncho.me/">Kyunghyun Cho</a>。2024–2026 年，我在 Meta FAIR 担任访问研究员，与 <a href="https://bkmi.github.io/">Ben Miller</a> 和 <a href="https://rtqichen.github.io/">Ricky Chen</a> 合作。此前，我在麻省理工学院跟随 <a href="https://interphases.org/">Yogesh Surendranath</a> 完成博士研究，并在 <a href="https://www.romangroup.mit.edu/">Yuriy Román-Leshkov</a> 课题组开展博士后研究。</p>
+    <p><strong>我目前正在申请教职，欢迎科学、工程及交叉学科方向的机会。</strong>我的 <a href="{{ '/posters/AIChE_2026.pdf' | relative_url }}">AIChE 2026 教职候选人海报（英文 PDF）</a>介绍了通过学习反应机理设计选择性催化剂的研究计划。</p>
+  </section>
+
+  <section class="section" id="research">
+    <h2 class="section-title">研究方向</h2>
+    <ul class="areas">
+      <li><strong>推理学习与化学文献证据</strong>
+        <p>如何让模型利用解题步骤和实验依据进行学习？<a href="{{ '/research/flow-matching-reasoning/' | relative_url }}">ReasonFlow</a> 用思维链监督流匹配模型的连续潜空间轨迹，在算术、逻辑和化学任务上研究这一通用方法。<a href="{{ '/research/chemistry-literature-synthesis/' | relative_url }}">AskChem</a> 将化学文献中的结论与原始证据关联，支持文献检索与综合分析。</p>
+      </li>
+      <li><strong>环境感知的分子构象生成</strong>
+        <p>同一个分子在真空、水溶液、蛋白质结合口袋和晶体中的三维构象有何不同？我研究能够利用环境信息的生成模型。<a href="{{ '/research/molecular-conformations/' | relative_url }}">EVA-Flow</a> 在这些环境之间共享化学知识，用统一模型生成分子构象。</p>
+      </li>
+      <li><strong>反应机理推断与实验设计</strong>
+        <p>当多个反应机理都能解释同一组动力学数据时，下一步应该测什么？我结合动力学模拟与实验观测，推断反应路径和速率常数，并寻找能够区分候选机理的实验。正在开展的 <a href="#spark">SPARK</a> 项目研究这一问题。</p>
+      </li>
+      <li><strong>催化剂与电化学界面设计</strong>
+        <p>我通过电化学、光谱和动力学实验研究活性表面、界面传输与选择性断键，并开发用于催化剂评价的机器学习方法。相关工作包括<a href="{{ '/research/experimental-electrocatalysis/' | relative_url }}">硫化镍氧还原、无膜燃料电池与介导的碳—碳键断裂</a>，以及 <a href="{{ '/research/catalysis-mechanisms/' | relative_url }}">CatScore 不对称催化选择性预测</a>。</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="section" id="publications">
+    <h2 class="section-title">代表论文</h2>
+    <ul class="pub-list">
+      {% for selection in page.selected_papers %}
+      {% assign paper = site.data.papers.papers | where: 'title', selection.title | first %}
+      <li class="pub">
+        {% if paper.image %}
+        <a class="pub-thumb" href="{{ paper.url | default: paper.pdf }}" aria-label="阅读论文：{{ paper.title | escape }}">
+          <img src="{{ paper.image | relative_url }}" alt="" loading="lazy">
+        </a>
+        {% endif %}
+        <div class="pub-body">
+          <a class="pub-title" lang="en" href="{{ paper.url | default: paper.pdf }}">{{ paper.title | escape }}</a>
+          <p class="pub-authors" lang="en">{{ paper.authors | replace: 'Bing Yan', '<strong>Bing Yan</strong>' }}</p>
+          <p class="pub-venue" lang="en">{{ selection.venue | escape }}</p>
+          <p class="pub-summary">{{ selection.summary | escape }}</p>
+          {% if paper.guide %}<p class="pub-guide"><a href="{{ '/research/' | append: paper.guide | append: '/' | relative_url }}{% if paper.guide_anchor %}#{{ paper.guide_anchor }}{% endif %}">阅读研究导读（英文）</a></p>{% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+    <p><a href="{{ '/papers/' | relative_url }}">查看完整论文列表（英文）</a></p>
+  </section>
+
+  <section class="section prose" id="spark">
+    <h2 class="section-title">进行中的研究：SPARK</h2>
+    <p class="project-status">公开手稿草稿，尚未发表</p>
+    <p>SPARK（Simulation-based Posterior Amortization for Reaction Kinetics）利用模拟与动力学观测推断反应路径和速率常数，并寻找能够区分候选机理的实验。当前手稿的案例重新分析已发表的循环伏安、析氢反应 Tafel 数据和热催化 CO 氧化数据。我们关注哪些机理能够拟合数据，以及下一项测量如何帮助检验这些机理。</p>
+    <ul class="research-links">
+      <li><a href="{{ '/spark.pdf' | relative_url }}">阅读手稿草稿（英文 PDF）</a></li>
+      <li><a href="{{ '/research/catalysis-mechanisms/' | relative_url }}#spark">研究导读（英文）</a></li>
+      <li><a href="https://huggingface.co/spaces/bing-yan/spark">循环伏安交互演示（英文）</a></li>
+    </ul>
+  </section>
+
+  <section class="section prose" id="guides">
+    <h2 class="section-title">研究导读与阅读清单</h2>
+    <p>以下导读以具体研究问题为起点，将我的论文与相关工作联系起来，并提供原始论文、方法说明、代码或演示链接。导读正文目前为英文。</p>
+    <ul class="guide-list">
+      <li><a href="{{ '/research/flow-matching-reasoning/' | relative_url }}">流匹配与连续潜空间推理</a>：如何利用思维链中的中间步骤监督生成模型？</li>
+      <li><a href="{{ '/research/chemistry-language-models/' | relative_url }}">化学大语言模型与分子表示</a>：表示方式如何影响预测的一致性与化学推理？</li>
+      <li><a href="{{ '/research/molecular-conformations/' | relative_url }}">分子构象生成</a>：如何建模不同环境中的三维分子结构？</li>
+      <li><a href="{{ '/research/chemistry-literature-synthesis/' | relative_url }}">化学文献检索与证据综合</a>：如何追溯一项科学结论的原始依据？</li>
+      <li><a href="{{ '/research/catalysis-mechanisms/' | relative_url }}">催化反应机理推断</a>：什么实验可以区分同样符合动力学数据的机理？</li>
+      <li><a href="{{ '/research/experimental-electrocatalysis/' | relative_url }}">实验电催化</a>：如何通过表面表征、界面传输与动力学实验理解催化活性？</li>
+    </ul>
+    <p><a href="{{ '/research/reading-list.bib' | relative_url }}" download>下载导读参考文献（BibTeX）</a></p>
+  </section>
+
+  <section class="section" id="background">
+    <h2 class="section-title">教育与研究经历</h2>
+    <ul class="cv-list">
+      <li class="cv-item"><span class="cv-when">2022 至今</span><span class="cv-what"><strong>纽约大学</strong>，计算机科学博士研究<br>导师：Kyunghyun Cho</span></li>
+      <li class="cv-item"><span class="cv-when">2019–2022</span><span class="cv-what"><strong>麻省理工学院</strong>，博士后研究<br>合作导师：Yuriy Román-Leshkov</span></li>
+      <li class="cv-item"><span class="cv-when">2014–2019</span><span class="cv-what"><strong>麻省理工学院</strong>，化学博士<br>导师：Yogesh Surendranath</span></li>
+      <li class="cv-item"><span class="cv-when">2010–2014</span><span class="cv-what"><strong>北京大学</strong>，化学学士<br>导师：Song Gao</span></li>
+    </ul>
+  </section>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": {{ page.url | absolute_url | jsonify }},
+  "name": "闫冰 Bing Yan｜人工智能与化学研究",
+  "inLanguage": "zh-Hans",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://bingyan.me/#bing-yan",
+    "name": "Bing Yan",
+    "alternateName": "闫冰",
+    "url": "https://bingyan.me/",
+    "description": {{ page.description | jsonify }},
+    "sameAs": [
+      {{ site.orcid_url | jsonify }},
+      {{ site.linkedin_url | jsonify }},
+      "https://github.com/bingyan4science"
+    ]
+  }
+}
+</script>
