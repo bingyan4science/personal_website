@@ -16,10 +16,17 @@
   <meta name="msvalidate.01" content="F4776232C5BC7EB3BD0CEEE8AB27E5AB">
   {% if page.sitemap == false %}<meta name="robots" content="noindex, follow">{% endif %}
   <link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
+  {% if page.translation_key == 'home' %}
+  <link rel="alternate" hreflang="en" href="{{ '/' | absolute_url }}">
+  <link rel="alternate" hreflang="zh-Hans" href="{{ '/zh/' | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">
+  {% endif %}
 
   <!-- Open Graph / Twitter -->
   {% if page.social_image %}{% assign social_image = page.social_image | absolute_url %}{% else %}{% assign social_image = "https://avatars.githubusercontent.com/u/32602403?v=4" %}{% endif %}
   <meta property="og:type" content="website">
+  {% if page.lang == 'zh-Hans' %}<meta property="og:locale" content="zh_CN">{% else %}<meta property="og:locale" content="en_US">{% endif %}
+  {% if page.translation_key == 'home' %}<meta property="og:locale:alternate" content="{% if page.lang == 'zh-Hans' %}en_US{% else %}zh_CN{% endif %}">{% endif %}
   <meta property="og:title" content="{{ page_title | escape }}">
   <meta property="og:description" content="{{ page_desc | escape }}">
   <meta property="og:url" content="{{ page.url | replace:'index.html','' | absolute_url }}">

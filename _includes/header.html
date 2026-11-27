@@ -1,18 +1,46 @@
 <header class="site-header">
   <div class="container header-bar">
-    <a class="brand" href="{{ "/" | relative_url }}">Bing Yan</a>
+    {% if page.lang == 'zh-Hans' %}
+    <a class="brand" href="{{ '/zh/' | relative_url }}">闫冰 · Bing Yan</a>
+    {% else %}
+    <a class="brand" href="{{ '/' | relative_url }}">Bing Yan</a>
+    {% endif %}
 
     <input type="checkbox" id="nav-toggle" class="nav-toggle">
-    <label for="nav-toggle" class="nav-burger" aria-label="Toggle navigation menu" role="button" tabindex="0">
+    <label for="nav-toggle" class="nav-burger" aria-label="{% if page.lang == 'zh-Hans' %}切换导航菜单{% else %}Toggle navigation menu{% endif %}" role="button" tabindex="0">
       <span></span><span></span><span></span>
     </label>
 
-    <nav class="site-nav" aria-label="Primary">
+    <nav class="site-nav" aria-label="{% if page.lang == 'zh-Hans' %}主导航{% else %}Primary{% endif %}">
+      {% if page.lang == 'zh-Hans' %}
+      <a href="{{ '/zh/' | relative_url }}#research">研究方向</a>
+      <a href="{{ '/zh/' | relative_url }}#publications">代表论文</a>
+      <a href="{{ '/zh/' | relative_url }}#guides">研究导读</a>
+      <a href="{{ '/cv/Bing_Yan_CV.pdf' | relative_url }}">简历</a>
+      <a href="{{ '/' | relative_url }}" lang="en" hreflang="en">English</a>
+      {% else %}
       <a href="{{ "/" | relative_url }}">Home</a>
       <a href="{{ "/research/" | relative_url }}">Research</a>
       <a href="{{ "/papers/" | relative_url }}">Publications</a>
       <a href="{{ "/cv/Bing_Yan_CV.pdf" | relative_url }}">CV</a>
       <a href="mailto:{{ site.email }}">Contact</a>
+      <a href="{{ '/zh/' | relative_url }}" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+      {% endif %}
     </nav>
   </div>
 </header>
+<script>
+  (function () {
+    var toggle = document.getElementById('nav-toggle');
+    var button = document.querySelector('.nav-burger');
+    button.addEventListener('keydown', function (event) {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        toggle.checked = !toggle.checked;
+      }
+    });
+    document.querySelectorAll('.site-nav a').forEach(function (link) {
+      link.addEventListener('click', function () { toggle.checked = false; });
+    });
+  }());
+</script>
