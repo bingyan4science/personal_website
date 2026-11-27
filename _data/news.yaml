@@ -16,7 +16,7 @@
 
 - date: "Sep 2026"
   html: >-
-    Our paper <a href="/papers/EVA_Flow.pdf"><em>EVA-Flow: Learning Shared Chemistry for Unified Environment-Aware
+    Our paper <a href="https://arxiv.org/abs/2610.36280"><em>EVA-Flow: Learning Shared Chemistry for Unified Environment-Aware
     Molecular Conformation Generation</em></a> has been accepted to
     <strong>Transactions on Machine Learning Research (TMLR)</strong>!
 
@@ -41,7 +41,7 @@
 
 - date: "Jul 26, 2024"
   html: >-
-    Our <a href="https://pubs.rsc.org/en/content/articlepdf/2024/DD/D4DD00114A">CatScore paper</a>
+    Our <a href="https://doi.org/10.1039/D4DD00114A">CatScore paper</a>
     is out in <em>Digital Discovery</em>. We introduce CatScore, a learning-based metric for evaluating
     asymmetric catalysis in organic chemistry that enables efficient, effective assessment of diverse
     catalyst-design models at both the instance and system levels.

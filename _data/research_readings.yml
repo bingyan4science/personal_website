@@ -115,7 +115,7 @@
   authors: [Bing Yan, Anuroop Sriram, Zachary Ward Ulissi, Kyunghyun Cho, Ricky T. Q. Chen, Benjamin Kurt Miller]
   journal: Transactions on Machine Learning Research
   year: 2026
-  url: https://openreview.net/forum?id=pD4Smou3Xp
+  url: https://arxiv.org/abs/2610.36280
 
 - key: corso2023diffdock
   theme: molecular-conformations
