@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "revision": "850ec8f92853213fecbae32a306b84760b792b3c",
+  "hashes": {
+    "https://bingyan.me/": "23d2139e6dbdeb953c024631d65698a80cd78215d428080c13d835cc63ec6c9b",
+    "https://bingyan.me/papers/": "6195201009b969a265dd0ec213e5c6550908e67b8c1115858260c630f087fda4",
+    "https://bingyan.me/research/": "56c6ec1c8d8020d61bd8d468ac945f388401314fda9d41a182ae3196873a5ce4",
+    "https://bingyan.me/research/catalysis-mechanisms/": "5a6d09d97137998d190223ca0f046b4a428305d0728236c8396adb86ce89fe61",
+    "https://bingyan.me/research/chemistry-language-models/": "29215dd2c4b7e62c502364826e3ede6c58c642bdc9052751be4007260f663061",
+    "https://bingyan.me/research/chemistry-literature-synthesis/": "543f127496ece507984db96314dd6be28792b884ca4ccd76ec179300bbc8c9c2",
+    "https://bingyan.me/research/experimental-electrocatalysis/": "e3480c812275c15ee45a75a991ddef60e069bfeb6fba46857a31a72fe9cad59a",
+    "https://bingyan.me/research/flow-matching-reasoning/": "c12b4433daf03e8fccade40e783db04e131a0e710d66860700b84a2ddcd15f79",
+    "https://bingyan.me/research/molecular-conformations/": "e48fa42f7903a7e06efe4011540443f580244076ddf01da1735b0005e2e7c0cf",
+    "https://bingyan.me/spark.pdf": "9f0c5d8169fcad52f3cfb9813aa2f743121ad376e0d0f91fae59e528737573b9",
+    "https://bingyan.me/zh/": "c2f739460b6b673b08dbffe884f0082b6f2deeb1c57cf0b1b6bef31372a6a106"
+  },
+  "checked_at": "2026-11-28T02:37:06.977379+00:00",
+  "submitted_urls": [
+    "https://bingyan.me/zh/"
+  ],
+  "response_status": 202
+}
