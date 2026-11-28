@@ -3,6 +3,7 @@ layout: null
 permalink: /sitemap.xml
 ---
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- indexnow-build:{{ site.github.build_revision }} -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   {% for entry in site.pages %}{% if entry.sitemap == false %}{% continue %}{% endif %}{% if entry.layout == "page" or entry.layout == "research-guide" %}
   <url>

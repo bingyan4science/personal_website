@@ -1,0 +1,6 @@
+---
+layout: null
+sitemap: false
+permalink: /indexnow-deployment.json
+---
+{"revision": {{ site.github.build_revision | jsonify }}}

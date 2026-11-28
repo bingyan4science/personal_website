@@ -1,0 +1,39 @@
+name: Notify IndexNow after publication
+
+on:
+  workflow_run:
+    workflows: [pages-build-deployment, pages build and deployment]
+    types: [completed]
+    branches: [master]
+  workflow_dispatch:
+
+# The only write is the submission ledger on the separate indexnow-state branch.
+permissions:
+  contents: write
+
+concurrency:
+  group: indexnow-production
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    if: >-
+      github.repository == 'bingyan4science/personal_website' &&
+      (github.event_name == 'workflow_dispatch' ||
+       (github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.head_branch == 'master' &&
+        github.event.workflow_run.head_repository.full_name == github.repository))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+          persist-credentials: false
+      - name: Check notification logic
+        run: python3 -m unittest discover -s .github/scripts -p 'test_*.py'
+      - name: Submit new and changed public URLs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          INDEXNOW_EXPECTED_REVISION: ${{ github.event.workflow_run.head_sha || github.sha }}
+        run: python3 .github/scripts/indexnow.py
