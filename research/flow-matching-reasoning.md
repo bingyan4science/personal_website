@@ -1,5 +1,7 @@
 ---
 layout: research-guide
+lang: en
+translation_key: flow-matching-reasoning
 title: "Flow matching for reasoning: learning continuous trajectories from chain of thought"
 guide_order: 0
 image: /images/reasonflow-figure.png

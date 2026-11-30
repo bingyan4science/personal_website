@@ -1,5 +1,7 @@
 ---
 layout: research-guide
+lang: en
+translation_key: molecular-conformations
 title: Molecular conformation generation
 guide_order: 2
 image: /images/eva-flow-figure.svg

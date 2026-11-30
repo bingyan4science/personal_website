@@ -2,6 +2,7 @@
 layout: page
 title: Main
 translation_key: home
+lang: en
 weight: 1.5
 show: 1
 description: Bing Yan connects machine learning with experimental chemistry to learn from imperfect evidence and design catalysts and reaction conditions. Ph.D. candidate in Computer Science at NYU and Ph.D. in Chemistry from MIT.
@@ -64,7 +65,7 @@ description: Bing Yan connects machine learning with experimental chemistry to l
   <div class="home-guides">
     <h3><a href="{{ '/research/' | relative_url }}">Research guides and reading lists</a></h3>
     <ul>
-      {% assign guides = site.pages | where: "layout", "research-guide" | sort: "guide_order" %}
+      {% assign guides = site.pages | where: "layout", "research-guide" | where: "lang", "en" | sort: "guide_order" %}
       {% for guide in guides %}
       <li><a href="{{ guide.url | relative_url }}">{{ guide.title | escape }}</a></li>
       {% endfor %}

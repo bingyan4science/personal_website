@@ -9,6 +9,7 @@
   "name": {{ page.title | jsonify }},
   "description": {{ page.description | jsonify }},
   "dateModified": {{ page.reviewed | jsonify }},
+  "inLanguage": {{ page.lang | default: "en" | jsonify }},
   "author": {"@type": "Person", "name": "Bing Yan", "url": {{ '/' | absolute_url | jsonify }}},
   "about": {
     "@type": "ScholarlyArticle",

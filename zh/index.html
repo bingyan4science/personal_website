@@ -6,7 +6,7 @@ translation_key: home
 helper: false
 permalink: /zh/
 description: 闫冰（Bing Yan），纽约大学计算机科学博士候选人、麻省理工学院化学博士。研究流匹配与连续潜空间推理、分子构象生成、化学文献综合、催化反应机理和实验电催化。
-reviewed: '2026-11-27'
+reviewed: '2026-11-30'
 selected_papers:
   - title: 'ReasonFlow: Flow Matching that Thinks Step by Step'
     venue: Findings of EMNLP 2026
@@ -66,16 +66,16 @@ selected_papers:
     <h2 class="section-title">研究方向</h2>
     <ul class="areas">
       <li><strong>推理学习与化学文献证据</strong>
-        <p>如何让模型利用解题步骤和实验依据进行学习？<a href="{{ '/research/flow-matching-reasoning/' | relative_url }}">ReasonFlow</a> 用思维链监督流匹配模型的连续潜空间轨迹，在算术、逻辑和化学任务上研究这一通用方法。<a href="{{ '/research/chemistry-literature-synthesis/' | relative_url }}">AskChem</a> 将化学文献中的结论与原始证据关联，支持文献检索与综合分析。</p>
+        <p>如何让模型利用解题步骤和实验依据进行学习？<a href="{{ '/zh/research/flow-matching-reasoning/' | relative_url }}">ReasonFlow</a> 用思维链监督流匹配模型的连续潜空间轨迹，在算术、逻辑和化学任务上研究这一通用方法。<a href="{{ '/zh/research/chemistry-literature-synthesis/' | relative_url }}">AskChem</a> 将化学文献中的结论与原始证据关联，支持文献检索与综合分析。</p>
       </li>
       <li><strong>环境感知的分子构象生成</strong>
-        <p>同一个分子在真空、水溶液、蛋白质结合口袋和晶体中的三维构象有何不同？我研究能够利用环境信息的生成模型。<a href="{{ '/research/molecular-conformations/' | relative_url }}">EVA-Flow</a> 在这些环境之间共享化学知识，用统一模型生成分子构象。</p>
+        <p>同一个分子在真空、水溶液、蛋白质结合口袋和晶体中的三维构象有何不同？我研究能够利用环境信息的生成模型。<a href="{{ '/zh/research/molecular-conformations/' | relative_url }}">EVA-Flow</a> 在这些环境之间共享化学知识，用统一模型生成分子构象。</p>
       </li>
       <li><strong>反应机理推断与实验设计</strong>
         <p>当多个反应机理都能解释同一组动力学数据时，下一步应该测什么？我结合动力学模拟与实验观测，推断反应路径和速率常数，并寻找能够区分候选机理的实验。正在开展的 <a href="#spark">SPARK</a> 项目研究这一问题。</p>
       </li>
       <li><strong>催化剂与电化学界面设计</strong>
-        <p>我通过电化学、光谱和动力学实验研究活性表面、界面传输与选择性断键，并开发用于催化剂评价的机器学习方法。相关工作包括<a href="{{ '/research/experimental-electrocatalysis/' | relative_url }}">硫化镍氧还原、无膜燃料电池与介导的碳—碳键断裂</a>，以及 <a href="{{ '/research/catalysis-mechanisms/' | relative_url }}">CatScore 不对称催化选择性预测</a>。</p>
+        <p>我通过电化学、光谱和动力学实验研究活性表面、界面传输与选择性断键，并开发用于催化剂评价的机器学习方法。相关工作包括<a href="{{ '/zh/research/experimental-electrocatalysis/' | relative_url }}">硫化镍氧还原、无膜燃料电池与介导的碳—碳键断裂</a>，以及 <a href="{{ '/zh/research/catalysis-mechanisms/' | relative_url }}">CatScore 不对称催化选择性预测</a>。</p>
       </li>
     </ul>
   </section>
@@ -96,7 +96,7 @@ selected_papers:
           <p class="pub-authors" lang="en">{{ paper.authors | replace: 'Bing Yan', '<strong>Bing Yan</strong>' }}</p>
           <p class="pub-venue" lang="en">{{ selection.venue | escape }}</p>
           <p class="pub-summary">{{ selection.summary | escape }}</p>
-          {% if paper.guide %}<p class="pub-guide"><a href="{{ '/research/' | append: paper.guide | append: '/' | relative_url }}{% if paper.guide_anchor %}#{{ paper.guide_anchor }}{% endif %}">阅读研究导读（英文）</a></p>{% endif %}
+          {% if paper.guide %}<p class="pub-guide"><a href="{{ '/zh/research/' | append: paper.guide | append: '/' | relative_url }}{% if paper.guide_anchor %}#{{ paper.guide_anchor }}{% endif %}">阅读中文研究导读</a></p>{% endif %}
         </div>
       </li>
       {% endfor %}
@@ -110,23 +110,23 @@ selected_papers:
     <p>SPARK（Simulation-based Posterior Amortization for Reaction Kinetics）利用模拟与动力学观测推断反应路径和速率常数，并寻找能够区分候选机理的实验。当前手稿的案例重新分析已发表的循环伏安、析氢反应 Tafel 数据和热催化 CO 氧化数据。我们关注哪些机理能够拟合数据，以及下一项测量如何帮助检验这些机理。</p>
     <ul class="research-links">
       <li><a href="{{ '/spark.pdf' | relative_url }}">阅读手稿草稿（英文 PDF）</a></li>
-      <li><a href="{{ '/research/catalysis-mechanisms/' | relative_url }}#spark">研究导读（英文）</a></li>
+      <li><a href="{{ '/zh/research/catalysis-mechanisms/' | relative_url }}#spark">中文研究导读</a></li>
       <li><a href="https://huggingface.co/spaces/bing-yan/spark">循环伏安交互演示（英文）</a></li>
     </ul>
   </section>
 
   <section class="section prose" id="guides">
     <h2 class="section-title">研究导读与阅读清单</h2>
-    <p>以下导读以具体研究问题为起点，将我的论文与相关工作联系起来，并提供原始论文、方法说明、代码或演示链接。导读正文目前为英文。</p>
+    <p>以下导读以具体研究问题为起点，将我的论文与相关工作联系起来，并提供原始论文、方法说明、代码或演示链接。六个主题均提供中文导读，可在各页切换至对应英文版。</p>
     <ul class="guide-list">
-      <li><a href="{{ '/research/flow-matching-reasoning/' | relative_url }}">流匹配与连续潜空间推理</a>：如何利用思维链中的中间步骤监督生成模型？</li>
-      <li><a href="{{ '/research/chemistry-language-models/' | relative_url }}">化学大语言模型与分子表示</a>：表示方式如何影响预测的一致性与化学推理？</li>
-      <li><a href="{{ '/research/molecular-conformations/' | relative_url }}">分子构象生成</a>：如何建模不同环境中的三维分子结构？</li>
-      <li><a href="{{ '/research/chemistry-literature-synthesis/' | relative_url }}">化学文献检索与证据综合</a>：如何追溯一项科学结论的原始依据？</li>
-      <li><a href="{{ '/research/catalysis-mechanisms/' | relative_url }}">催化反应机理推断</a>：什么实验可以区分同样符合动力学数据的机理？</li>
-      <li><a href="{{ '/research/experimental-electrocatalysis/' | relative_url }}">实验电催化</a>：如何通过表面表征、界面传输与动力学实验理解催化活性？</li>
+      <li><a href="{{ '/zh/research/flow-matching-reasoning/' | relative_url }}">流匹配与连续潜空间推理</a>：如何利用思维链中的中间步骤监督生成模型？</li>
+      <li><a href="{{ '/zh/research/chemistry-language-models/' | relative_url }}">化学大语言模型与分子表示</a>：表示方式如何影响预测的一致性与化学推理？</li>
+      <li><a href="{{ '/zh/research/molecular-conformations/' | relative_url }}">分子构象生成</a>：如何建模不同环境中的三维分子结构？</li>
+      <li><a href="{{ '/zh/research/chemistry-literature-synthesis/' | relative_url }}">化学文献检索与证据综合</a>：如何追溯一项科学结论的原始依据？</li>
+      <li><a href="{{ '/zh/research/catalysis-mechanisms/' | relative_url }}">催化反应机理推断</a>：什么实验可以区分同样符合动力学数据的机理？</li>
+      <li><a href="{{ '/zh/research/experimental-electrocatalysis/' | relative_url }}">实验电催化</a>：如何通过表面表征、界面传输与动力学实验理解催化活性？</li>
     </ul>
-    <p><a href="{{ '/research/reading-list.bib' | relative_url }}" download>下载导读参考文献（BibTeX）</a></p>
+    <p><a href="{{ '/zh/research/' | relative_url }}">浏览全部中文研究主题与阅读清单</a> · <a href="{{ '/research/reading-list.bib' | relative_url }}" download>下载导读参考文献（BibTeX）</a></p>
   </section>
 
   <section class="section" id="background">

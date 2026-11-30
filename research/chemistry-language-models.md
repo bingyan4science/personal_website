@@ -1,5 +1,7 @@
 ---
 layout: research-guide
+lang: en
+translation_key: chemistry-language-models
 title: Molecular representations and latent reasoning in chemistry
 guide_order: 1
 image: /images/consistency.png

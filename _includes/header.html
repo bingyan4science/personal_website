@@ -1,3 +1,11 @@
+{% assign english_url = '/' %}
+{% assign chinese_url = '/zh/' %}
+{% if page.translation_key %}
+  {% assign translations = site.pages | where: "translation_key", page.translation_key %}
+  {% for translation in translations %}
+    {% if translation.lang == 'zh-Hans' %}{% assign chinese_url = translation.url %}{% else %}{% assign english_url = translation.url %}{% endif %}
+  {% endfor %}
+{% endif %}
 <header class="site-header">
   <div class="container header-bar">
     {% if page.lang == 'zh-Hans' %}
@@ -15,16 +23,16 @@
       {% if page.lang == 'zh-Hans' %}
       <a href="{{ '/zh/' | relative_url }}#research">研究方向</a>
       <a href="{{ '/zh/' | relative_url }}#publications">代表论文</a>
-      <a href="{{ '/zh/' | relative_url }}#guides">研究导读</a>
+      <a href="{{ '/zh/research/' | relative_url }}">研究导读</a>
       <a href="{{ '/cv/Bing_Yan_CV.pdf' | relative_url }}">简历</a>
-      <a href="{{ '/' | relative_url }}" lang="en" hreflang="en">English</a>
+      <a href="{{ english_url | relative_url }}" lang="en" hreflang="en">English</a>
       {% else %}
       <a href="{{ "/" | relative_url }}">Home</a>
       <a href="{{ "/research/" | relative_url }}">Research</a>
       <a href="{{ "/papers/" | relative_url }}">Publications</a>
       <a href="{{ "/cv/Bing_Yan_CV.pdf" | relative_url }}">CV</a>
       <a href="mailto:{{ site.email }}">Contact</a>
-      <a href="{{ '/zh/' | relative_url }}" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+      <a href="{{ chinese_url | relative_url }}" lang="zh-Hans" hreflang="zh-Hans">中文</a>
       {% endif %}
     </nav>
   </div>

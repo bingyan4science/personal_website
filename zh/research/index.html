@@ -1,0 +1,61 @@
+---
+layout: page
+title: 研究主题与阅读清单
+lang: zh-Hans
+translation_key: research
+helper: false
+description: 闫冰（Bing Yan）的中文研究导读与阅读清单，涵盖流匹配与连续潜空间推理、化学语言模型、分子构象生成、化学文献证据综合、催化反应机理与实验电催化。
+permalink: /zh/research/
+reviewed: '2026-11-30'
+---
+
+<section class="section research-index">
+  <header class="research-intro">
+    <h1>研究主题</h1>
+    <p>我开发利用推理步骤与实验证据的学习方法，并研究分子结构和环境如何影响化学反应性。这些导读将我的论文与来自麻省理工学院、纽约大学、Meta FAIR 及相关领域同事的工作联系起来。每篇从一个具体问题出发，例如流匹配如何从解题过程学习，或哪项实验能够支持有关催化剂的结论。</p>
+    <p>导读正文为中文，参考文献保留原始论文标题、作者与链接，便于检索和引用。各页顶部的 English 链接可切换至对应英文版。</p>
+  </header>
+
+  <div class="guide-directory">
+    {% assign guides = site.pages | where: "layout", "research-guide" | where: "lang", "zh-Hans" | sort: "guide_order" %}
+    {% for guide in guides %}
+    <article class="guide-entry">
+      <span class="guide-figure">
+        <img src="{{ guide.image | relative_url }}" alt="" loading="lazy">
+      </span>
+      <div>
+        <h2><a href="{{ guide.url | relative_url }}">{{ guide.title | escape }}</a></h2>
+        <p>{{ guide.question | escape }}</p>
+        <p class="guide-topics">{{ guide.topics | escape }}</p>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+
+  <section id="bibliography" class="guide-downloads">
+    <h2>参考文献与下载</h2>
+    <p>中英文导读使用同一份参考文献数据，涵盖全部 {{ guides | size }} 个研究主题。</p>
+    <ul class="research-links">
+      <li><a href="{{ '/research/reading-list.bib' | relative_url }}" download>下载参考文献（BibTeX）</a></li>
+      <li><a href="{{ '/research/readings.json' | relative_url }}">论文元数据（JSON）</a></li>
+      <li><a href="{{ '/research/navigation.json' | relative_url }}">双语导读目录（JSON）</a></li>
+    </ul>
+    <details class="reading-list">
+      <summary>按主题浏览全部 {{ site.data.research_readings | size }} 篇参考文献</summary>
+      {% for guide in guides %}
+      {% assign slug = guide.translation_key %}
+      <h3><a href="{{ guide.url | relative_url }}">{{ guide.title | escape }}</a></h3>
+      <ul>
+        {% for paper in site.data.research_readings %}
+        {% if paper.theme == slug or paper.themes contains slug %}
+        <li lang="en">
+          <a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a> ({{ paper.year }})
+          <span class="reading-authors">{{ paper.authors | join: ', ' | escape }}</span>
+        </li>
+        {% endif %}
+        {% endfor %}
+      </ul>
+      {% endfor %}
+    </details>
+  </section>
+</section>

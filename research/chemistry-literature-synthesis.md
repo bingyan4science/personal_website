@@ -1,5 +1,7 @@
 ---
 layout: research-guide
+lang: en
+translation_key: chemistry-literature-synthesis
 title: Chemistry literature synthesis
 guide_order: 3
 image: /images/askchem-figure.png

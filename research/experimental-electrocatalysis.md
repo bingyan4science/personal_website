@@ -1,5 +1,7 @@
 ---
 layout: research-guide
+lang: en
+translation_key: experimental-electrocatalysis
 title: "Experimental electrocatalysis: active sites, surface area, and selective bond activation"
 guide_order: 5
 image: /images/Joule2017.jpg

@@ -16,7 +16,7 @@ description: Publications by Bing Yan in AI + Chemistry, machine learning, and e
   </p>
 
   <ul class="pub-list">
-    {% assign guides = site.pages | where: "layout", "research-guide" %}
+    {% assign guides = site.pages | where: "layout", "research-guide" | where: "lang", "en" %}
     {% for paper in site.data.papers.papers %}
     <li class="pub">
       {% if paper.image %}

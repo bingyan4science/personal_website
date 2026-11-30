@@ -1,5 +1,7 @@
 ---
 layout: research-guide
+lang: en
+translation_key: catalysis-mechanisms
 title: Inferring catalytic mechanisms from kinetic data
 guide_order: 4
 image: /images/Joule2017.jpg

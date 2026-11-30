@@ -514,12 +514,22 @@ main { display: block; }
 .social svg { width: 22px; height: 22px; fill: currentColor; }
 .copyright { margin: 0; font-size: .85rem; }
 
-/* Chinese homepage */
+/* Chinese pages */
 html:lang(zh) {
   --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
   --font-serif: "Newsreader", "Songti SC", "Noto Serif CJK SC", Georgia, serif;
 }
 .zh-home { line-height: 1.85; }
+html:lang(zh) .research-index,
+html:lang(zh) .research-guide { line-height: 1.85; }
+html:lang(zh) .research-intro h1,
+html:lang(zh) .guide-heading h1,
+html:lang(zh) .guide-entry h2,
+html:lang(zh) .guide-body h2,
+html:lang(zh) .guide-body h3 { line-height: 1.5; }
+html:lang(zh) .guide-breadcrumb { overflow-wrap: anywhere; }
+html:lang(zh) .guide-body h2[id],
+html:lang(zh) .guide-body h3[id] { scroll-margin-top: 6rem; }
 .zh-home section[id] { scroll-margin-top: 6rem; }
 .zh-home .name { line-height: 1.3; }
 .zh-home .name span { display: inline-block; font-size: .68em; margin-left: .35em; }

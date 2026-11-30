@@ -3,6 +3,8 @@ layout: page
 title: Research themes and reading guides
 description: Reading guides on flow matching for reasoning, molecular conformations, chemistry language models, literature synthesis, and experimental and mechanistic catalysis.
 permalink: /research/
+lang: en
+translation_key: research
 ---
 
 <section class="section research-index">
@@ -12,7 +14,7 @@ permalink: /research/
   </header>
 
   <div class="guide-directory">
-    {% assign guides = site.pages | where: "layout", "research-guide" | sort: "guide_order" %}
+    {% assign guides = site.pages | where: "layout", "research-guide" | where: "lang", "en" | sort: "guide_order" %}
     {% for guide in guides %}
     <article class="guide-entry">
       <span class="guide-figure">

@@ -8,6 +8,8 @@ permalink: /research/navigation.json
     {% for guide in guides -%}
     {
       "title": {{ guide.title | jsonify }},
+      "language": {{ guide.lang | default: "en" | jsonify }},
+      "translation_key": {{ guide.translation_key | jsonify }},
       "question": {{ guide.question | jsonify }},
       "url": {{ guide.url | absolute_url | jsonify }},
       "updated": {{ guide.reviewed | jsonify }}
