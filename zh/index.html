@@ -5,30 +5,30 @@ lang: zh-Hans
 translation_key: home
 helper: false
 permalink: /zh/
-description: 闫冰（Bing Yan），纽约大学计算机科学博士候选人、麻省理工学院化学博士。研究流匹配与连续潜空间推理、分子构象生成、化学文献综合、催化反应机理和实验电催化。
+description: 闫冰（Bing Yan），纽约大学计算机科学博士候选人、麻省理工学院化学博士。研究流匹配与连续潜空间推理、分子构象生成、化学文献分析、催化反应机理和实验电催化。
 reviewed: '2026-11-30'
 selected_papers:
   - title: 'ReasonFlow: Flow Matching that Thinks Step by Step'
     venue: Findings of EMNLP 2026
-    summary: 用中间推理步骤监督流匹配的连续潜空间轨迹，从思维链示例中学习，并在推断时通过潜空间积分生成答案。评测涵盖算术、逻辑推理和化学。
+    summary: 利用解题过程中的中间步骤训练流匹配模型，使模型通过连续的潜空间轨迹生成答案。评估涵盖算术、逻辑推理和化学任务。
   - title: 'EVA-Flow: Learning Shared Chemistry for Unified Environment-Aware Molecular Conformation Generation'
     venue: TMLR 2026
-    summary: 用统一的生成模型学习真空、水溶液、蛋白质口袋和晶体中的分子构象，研究不同环境之间如何共享化学知识。
+    summary: 用同一个生成模型预测分子在真空、水溶液、蛋白质口袋和晶体中的构象，研究跨环境训练能否提高预测能力。
   - title: 'AskChem: Claim-Centered Infrastructure for Chemistry Literature Synthesis'
     venue: EMNLP 2026 System Demonstrations
-    summary: 以文献中的具体结论为检索单元，将结论关联到来源论文及证据位置，帮助研究者查找、核对和综合化学文献。
+    summary: 以论文中的具体研究结论为检索对象，提供原文出处和证据位置，帮助研究者检索文献、核查结论并开展综合分析。
   - title: Inconsistency of LLMs in Molecular Representations
     venue: Digital Discovery 2025
-    summary: 同一个分子写成 SMILES 或 IUPAC 名称时，大语言模型会给出相同预测吗？我们分别评估预测的一致性与准确率，研究分子表示方式对化学任务的影响。
+    summary: 同一个分子分别用 SMILES 和 IUPAC 名称表示时，大语言模型会给出相同预测吗？我们从一致性和准确率两个方面，考察分子表示方式对化学预测的影响。
   - title: 'CatScore: Evaluating Asymmetric Catalyst Design at High Efficiency'
     venue: Digital Discovery 2024
-    summary: 根据底物与候选催化剂预测不对称烯烃氢化的产物选择性，为催化剂筛选与设计提供可比较的评价方法。
+    summary: 根据底物和候选催化剂预测烯烃不对称加氢的产物选择性，为催化剂筛选与设计提供评价依据。
   - title: Electrochemical Activation of C-C Bonds through Mediated Hydrogen Atom Transfer Reactions
     venue: ChemSusChem 2022
-    summary: 通过介导的氢原子转移实现电化学碳—碳键活化，并研究模型化合物、苯乙烯低聚物和聚苯乙烯的氧化断裂。
+    summary: 利用介体参与的氢原子转移反应实现电化学碳—碳键活化，研究模型化合物、苯乙烯低聚物和聚苯乙烯的氧化断键。
   - title: Mixed Electron-Proton Conductors Enable Spatial Separation of Bond Activation and Charge Transfer in Electrocatalysis
     venue: JACS 2019
-    summary: 利用混合电子—质子导体，在空间上分离氢气活化与电荷转移界面，研究界面传输如何参与电催化反应。
+    summary: 利用同时传导电子和质子的材料，使氢气活化与电荷转移发生在不同界面，并研究氢传输如何将两个过程耦合起来。
 ---
 
 <div class="zh-home">
@@ -57,25 +57,26 @@ selected_papers:
 
   <section class="section prose" id="about">
     <h2 class="section-title">简介</h2>
-    <p>我的研究结合机器学习与实验化学，探索分子结构和反应环境如何决定化学反应性。我开发能够从不完整观测中学习的模型，区分相互竞争的解释，并选择能够检验这些解释的实验，最终用于设计催化剂和反应条件。</p>
-    <p>我在纽约大学的导师是 <a href="https://www.kyunghyuncho.me/">Kyunghyun Cho</a>。2024–2026 年，我在 Meta FAIR 担任访问研究员，与 <a href="https://bkmi.github.io/">Ben Miller</a> 和 <a href="https://rtqichen.github.io/">Ricky Chen</a> 合作。此前，我在麻省理工学院跟随 <a href="https://interphases.org/">Yogesh Surendranath</a> 完成博士研究，并在 <a href="https://www.romangroup.mit.edu/">Yuriy Román-Leshkov</a> 课题组开展博士后研究。</p>
-    <p><strong>我目前正在申请教职，欢迎科学、工程及交叉学科方向的机会。</strong>我的 <a href="{{ '/posters/AIChE_2026.pdf' | relative_url }}">AIChE 2026 教职候选人海报（英文 PDF）</a>介绍了通过学习反应机理设计选择性催化剂的研究计划。</p>
+    <p>我目前在纽约大学攻读计算机科学博士学位，导师是 <a href="https://www.kyunghyuncho.me/">Kyunghyun Cho</a> 教授。</p>
+    <p>我结合机器学习与实验化学，研究分子结构和反应环境如何影响化学反应。我开发模型，从不完整的实验信息中推断可能的反应机理，再通过实验区分和检验这些机理，并用实验结果改进预测。我的目标是将这些认识用于催化剂和反应条件的设计。</p>
+    <p>此前，我在麻省理工学院师从 <a href="https://interphases.org/">Yogesh Surendranath</a> 教授，获得化学博士学位，随后在 <a href="https://www.romangroup.mit.edu/">Yuriy Román-Leshkov</a> 教授课题组从事博士后研究。2024–2026 年，我在 Meta FAIR 担任访问研究员，与 <a href="https://bkmi.github.io/">Ben Miller</a> 和 <a href="https://rtqichen.github.io/">Ricky Chen</a> 合作。</p>
+    <p><strong>我正在申请理工科及交叉学科领域的教职，欢迎联系交流。</strong>我的 <a href="{{ '/posters/AIChE_2026.pdf' | relative_url }}">AIChE 2026 研究海报（英文 PDF）</a>介绍了围绕反应机理与选择性催化的研究计划。</p>
   </section>
 
   <section class="section" id="research">
     <h2 class="section-title">研究方向</h2>
     <ul class="areas">
-      <li><strong>推理学习与化学文献证据</strong>
-        <p>如何让模型利用解题步骤和实验依据进行学习？<a href="{{ '/zh/research/flow-matching-reasoning/' | relative_url }}">ReasonFlow</a> 用思维链监督流匹配模型的连续潜空间轨迹，在算术、逻辑和化学任务上研究这一通用方法。<a href="{{ '/zh/research/chemistry-literature-synthesis/' | relative_url }}">AskChem</a> 将化学文献中的结论与原始证据关联，支持文献检索与综合分析。</p>
+      <li><strong>推理学习与文献分析</strong>
+        <p>我研究如何利用解题过程训练模型。<a href="{{ '/zh/research/flow-matching-reasoning/' | relative_url }}">ReasonFlow</a> 将中间推理步骤作为监督信号，训练流匹配模型，并在算术、逻辑和化学任务上检验这一方法。<a href="{{ '/zh/research/chemistry-literature-synthesis/' | relative_url }}">AskChem</a> 则关注化学文献中的结论与证据，帮助读者检索研究发现、追溯原始出处。</p>
       </li>
-      <li><strong>环境感知的分子构象生成</strong>
-        <p>同一个分子在真空、水溶液、蛋白质结合口袋和晶体中的三维构象有何不同？我研究能够利用环境信息的生成模型。<a href="{{ '/zh/research/molecular-conformations/' | relative_url }}">EVA-Flow</a> 在这些环境之间共享化学知识，用统一模型生成分子构象。</p>
+      <li><strong>不同环境下的分子构象生成</strong>
+        <p>同一个分子在真空、水溶液、蛋白质结合口袋和晶体中，可能呈现不同的三维构象。我研究如何在分子生成模型中考虑这些环境差异。<a href="{{ '/zh/research/molecular-conformations/' | relative_url }}">EVA-Flow</a> 用同一个模型学习不同环境中的构象，探索跨环境训练的作用。</p>
       </li>
       <li><strong>反应机理推断与实验设计</strong>
-        <p>当多个反应机理都能解释同一组动力学数据时，下一步应该测什么？我结合动力学模拟与实验观测，推断反应路径和速率常数，并寻找能够区分候选机理的实验。正在开展的 <a href="#spark">SPARK</a> 项目研究这一问题。</p>
+        <p>如果几种反应机理都能拟合同一组动力学数据，该做什么实验才能区分它们？我结合动力学模拟与实验数据，推断反应路径和速率常数，并设计检验这些机理的实验。正在开发的 <a href="#spark">SPARK</a> 就围绕这一问题展开。</p>
       </li>
       <li><strong>催化剂与电化学界面设计</strong>
-        <p>我通过电化学、光谱和动力学实验研究活性表面、界面传输与选择性断键，并开发用于催化剂评价的机器学习方法。相关工作包括<a href="{{ '/zh/research/experimental-electrocatalysis/' | relative_url }}">硫化镍氧还原、无膜燃料电池与介导的碳—碳键断裂</a>，以及 <a href="{{ '/zh/research/catalysis-mechanisms/' | relative_url }}">CatScore 不对称催化选择性预测</a>。</p>
+        <p>我用电化学、光谱和动力学实验研究催化剂的活性表面、界面传输和选择性断键，也利用机器学习预测催化剂选择性。相关研究包括<a href="{{ '/zh/research/experimental-electrocatalysis/' | relative_url }}">硫化镍氧还原、无膜燃料电池和介体参与的碳—碳键断裂</a>，以及 <a href="{{ '/zh/research/catalysis-mechanisms/' | relative_url }}">CatScore 不对称催化选择性预测</a>。</p>
       </li>
     </ul>
   </section>
@@ -106,10 +107,10 @@ selected_papers:
 
   <section class="section prose" id="spark">
     <h2 class="section-title">进行中的研究：SPARK</h2>
-    <p class="project-status">公开手稿草稿，尚未发表</p>
-    <p>SPARK（Simulation-based Posterior Amortization for Reaction Kinetics）利用模拟与动力学观测推断反应路径和速率常数，并寻找能够区分候选机理的实验。当前手稿的案例重新分析已发表的循环伏安、析氢反应 Tafel 数据和热催化 CO 氧化数据。我们关注哪些机理能够拟合数据，以及下一项测量如何帮助检验这些机理。</p>
+    <p class="project-status">论文草稿已公开，尚未发表</p>
+    <p>SPARK（Simulation-based Posterior Amortization for Reaction Kinetics）根据动力学数据推断反应路径和速率常数，并通过模拟寻找能够区分不同机理的实验条件。在目前的案例研究中，我们重新分析了已发表的循环伏安、析氢反应 Tafel 曲线和热催化 CO 氧化数据，考察哪些机理与现有数据相符，以及哪些进一步的测量能够区分这些机理。</p>
     <ul class="research-links">
-      <li><a href="{{ '/spark.pdf' | relative_url }}">阅读手稿草稿（英文 PDF）</a></li>
+      <li><a href="{{ '/spark.pdf' | relative_url }}">阅读论文草稿（英文 PDF）</a></li>
       <li><a href="{{ '/zh/research/catalysis-mechanisms/' | relative_url }}#spark">中文研究导读</a></li>
       <li><a href="https://huggingface.co/spaces/bing-yan/spark">循环伏安交互演示（英文）</a></li>
     </ul>
@@ -117,22 +118,22 @@ selected_papers:
 
   <section class="section prose" id="guides">
     <h2 class="section-title">研究导读与阅读清单</h2>
-    <p>以下导读以具体研究问题为起点，将我的论文与相关工作联系起来，并提供原始论文、方法说明、代码或演示链接。六个主题均提供中文导读，可在各页切换至对应英文版。</p>
+    <p>这里整理了六个研究主题的阅读建议，介绍我的研究和相关领域的工作，并附上论文、代码及演示链接。你可以从感兴趣的问题入手，也可以在各篇导读中切换到英文版。</p>
     <ul class="guide-list">
       <li><a href="{{ '/zh/research/flow-matching-reasoning/' | relative_url }}">流匹配与连续潜空间推理</a>：如何利用思维链中的中间步骤监督生成模型？</li>
       <li><a href="{{ '/zh/research/chemistry-language-models/' | relative_url }}">化学大语言模型与分子表示</a>：表示方式如何影响预测的一致性与化学推理？</li>
       <li><a href="{{ '/zh/research/molecular-conformations/' | relative_url }}">分子构象生成</a>：如何建模不同环境中的三维分子结构？</li>
       <li><a href="{{ '/zh/research/chemistry-literature-synthesis/' | relative_url }}">化学文献检索与证据综合</a>：如何追溯一项科学结论的原始依据？</li>
-      <li><a href="{{ '/zh/research/catalysis-mechanisms/' | relative_url }}">催化反应机理推断</a>：什么实验可以区分同样符合动力学数据的机理？</li>
+      <li><a href="{{ '/zh/research/catalysis-mechanisms/' | relative_url }}">催化反应机理推断</a>：几种机理都能解释现有数据时，该怎样设计验证实验？</li>
       <li><a href="{{ '/zh/research/experimental-electrocatalysis/' | relative_url }}">实验电催化</a>：如何通过表面表征、界面传输与动力学实验理解催化活性？</li>
     </ul>
-    <p><a href="{{ '/zh/research/' | relative_url }}">浏览全部中文研究主题与阅读清单</a> · <a href="{{ '/research/reading-list.bib' | relative_url }}" download>下载导读参考文献（BibTeX）</a></p>
+    <p><a href="{{ '/zh/research/' | relative_url }}">查看全部研究导读与阅读清单</a> · <a href="{{ '/research/reading-list.bib' | relative_url }}" download>下载导读参考文献（BibTeX）</a></p>
   </section>
 
   <section class="section" id="background">
     <h2 class="section-title">教育与研究经历</h2>
     <ul class="cv-list">
-      <li class="cv-item"><span class="cv-when">2022 至今</span><span class="cv-what"><strong>纽约大学</strong>，计算机科学博士研究<br>导师：Kyunghyun Cho</span></li>
+      <li class="cv-item"><span class="cv-when">2022 至今</span><span class="cv-what"><strong>纽约大学</strong>，计算机科学博士在读<br>导师：Kyunghyun Cho</span></li>
       <li class="cv-item"><span class="cv-when">2019–2022</span><span class="cv-what"><strong>麻省理工学院</strong>，博士后研究<br>合作导师：Yuriy Román-Leshkov</span></li>
       <li class="cv-item"><span class="cv-when">2014–2019</span><span class="cv-what"><strong>麻省理工学院</strong>，化学博士<br>导师：Yogesh Surendranath</span></li>
       <li class="cv-item"><span class="cv-when">2010–2014</span><span class="cv-what"><strong>北京大学</strong>，化学学士<br>导师：Song Gao</span></li>

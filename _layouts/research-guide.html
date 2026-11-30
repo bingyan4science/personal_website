@@ -10,7 +10,7 @@ layout: default
   <header class="guide-heading">
     <h1>{{ page.question | escape }}</h1>
     {% if page.lang == 'zh-Hans' %}
-    <p>闫冰（Bing Yan）撰写的研究导读 · 更新于 <time datetime="{{ page.reviewed }}">{{ page.reviewed | date: "%Y年%-m月%-d日" }}</time></p>
+    <p>作者：闫冰（Bing Yan） · 更新日期： <time datetime="{{ page.reviewed }}">{{ page.reviewed | date: "%Y年%-m月%-d日" }}</time></p>
     {% else %}
     <p>Reading guide by Bing Yan · Updated <time datetime="{{ page.reviewed }}">{{ page.reviewed | date: "%B %-d, %Y" }}</time></p>
     {% endif %}
@@ -20,7 +20,7 @@ layout: default
   </div>
   <footer class="guide-downloads">
     {% if page.lang == 'zh-Hans' %}
-    <a href="{{ '/zh/research/#bibliography' | relative_url }}">全部导读的参考文献与下载</a>
+    <a href="{{ '/zh/research/#bibliography' | relative_url }}">查看全部参考文献与下载</a>
     {% else %}
     <a href="{{ '/research/#bibliography' | relative_url }}">Citations and downloads for all guides</a>
     {% endif %}
