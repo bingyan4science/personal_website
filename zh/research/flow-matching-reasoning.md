@@ -12,16 +12,16 @@ lang: zh-Hans
 helper: false
 translation_key: flow-matching-reasoning
 permalink: /zh/research/flow-matching-reasoning/
-reviewed: '2026-11-30'
+reviewed: '2026-12-01'
 ---
 
-**ReasonFlow 将解题的中间步骤作为监督信号，用于训练连续潜空间中的流模型。** 训练时，模型学习带有解题过程的示例。推断时，则在潜空间中对流进行积分，并将终点解码为答案。研究在算术、逻辑演绎和化学任务上，从不同角度检验了这一通用方法。[ReasonFlow, Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.2268/)
+**ReasonFlow 将解题的中间步骤作为监督信号，用于训练连续潜空间中的流模型。** 训练时，我们用包含解题过程的样本训练模型。推断时，模型在潜空间中沿学到的流积分，再将轨迹终点解码为答案。我们在算术、逻辑演绎和化学任务中检验了这一方法。[ReasonFlow, Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.2268/)
 
 [阅读论文](https://aclanthology.org/2026.findings-emnlp.2268/) · [下载 PDF]({{ '/reasonflow.pdf' | relative_url }}) · [代码与复现说明](https://github.com/bingyan4science/reasonflow) · [下载 BibTeX]({{ '/research/reasonflow.bib' | relative_url }})
 
 ## 思维链如何为流模型提供监督？
 
-ReasonFlow 的实现包含三个需要训练的部分：
+ReasonFlow 的训练与推断过程如下：
 
 1. **编码解题过程。** 随着解题步骤增加，语言模型将截至当前步骤的文本编码为一个连续向量，称为“锚点”。
 2. **训练流模型。** 沿着连接这些锚点的路径，流模型学习每个时刻对应的目标。解题的中间步骤由此在整个训练过程中提供监督。

@@ -6,7 +6,7 @@ translation_key: home
 helper: false
 permalink: /zh/
 description: 闫冰（Bing Yan），纽约大学计算机科学博士候选人、麻省理工学院化学博士。研究流匹配与连续潜空间推理、分子构象生成、化学文献分析、催化反应机理和实验电催化。
-reviewed: '2026-11-30'
+reviewed: '2026-12-01'
 selected_papers:
   - title: 'ReasonFlow: Flow Matching that Thinks Step by Step'
     venue: Findings of EMNLP 2026
@@ -57,23 +57,22 @@ selected_papers:
 
   <section class="section prose" id="about">
     <h2 class="section-title">简介</h2>
-    <p>我目前在纽约大学攻读计算机科学博士学位，导师是 <a href="https://www.kyunghyuncho.me/">Kyunghyun Cho</a> 教授。</p>
-    <p>我结合机器学习与实验化学，研究分子结构和反应环境如何影响化学反应。我开发模型，从不完整的实验信息中推断可能的反应机理，再通过实验区分和检验这些机理，并用实验结果改进预测。我的目标是将这些认识用于催化剂和反应条件的设计。</p>
-    <p>此前，我在麻省理工学院师从 <a href="https://interphases.org/">Yogesh Surendranath</a> 教授，获得化学博士学位，随后在 <a href="https://www.romangroup.mit.edu/">Yuriy Román-Leshkov</a> 教授课题组从事博士后研究。2024–2026 年，我在 Meta FAIR 担任访问研究员，与 <a href="https://bkmi.github.io/">Ben Miller</a> 和 <a href="https://rtqichen.github.io/">Ricky Chen</a> 合作。</p>
-    <p><strong>我正在申请理工科及交叉学科领域的教职，欢迎联系交流。</strong>我的 <a href="{{ '/posters/AIChE_2026.pdf' | relative_url }}">AIChE 2026 研究海报（英文 PDF）</a>介绍了围绕反应机理与选择性催化的研究计划。</p>
+    <p>我是闫冰，目前在纽约大学攻读计算机科学博士学位，师从 <a href="https://www.kyunghyuncho.me/">Kyunghyun Cho</a> 教授。此前，我在麻省理工学院获得化学博士学位，博士期间师从 <a href="https://interphases.org/">Yogesh Surendranath</a> 教授，随后在 <a href="https://www.romangroup.mit.edu/">Yuriy Román-Leshkov</a> 教授课题组从事博士后研究。2024 至 2026 年，我还曾在 Meta FAIR 担任访问研究员，与 <a href="https://bkmi.github.io/">Ben Miller</a> 和 <a href="https://rtqichen.github.io/">Ricky Chen</a> 合作。</p>
+    <p>我的研究主要围绕机器学习、分子建模和催化反应展开。我关心的一个核心问题是：如何从不完整的实验数据中理解反应机理，并据此设计催化剂和反应条件？围绕这一问题，我结合生成模型、动力学模拟与实验研究，分析分子结构和反应环境对反应的影响。我希望用模型帮助选择下一步实验，再通过实验检验和改进模型，为新分子的合成提供新的方法。</p>
+    <p><strong>我目前正在寻找教职机会，欢迎理科、工科及交叉学科院系的同仁联系交流。</strong>关于未来的研究计划，可参阅我的 <a href="{{ '/posters/AIChE_2026.pdf' | relative_url }}">AIChE 2026 研究海报（英文 PDF）</a>，其中介绍了如何从反应机理出发设计高选择性的催化剂。</p>
   </section>
 
   <section class="section" id="research">
     <h2 class="section-title">研究方向</h2>
     <ul class="areas">
-      <li><strong>推理学习与文献分析</strong>
-        <p>我研究如何利用解题过程训练模型。<a href="{{ '/zh/research/flow-matching-reasoning/' | relative_url }}">ReasonFlow</a> 将中间推理步骤作为监督信号，训练流匹配模型，并在算术、逻辑和化学任务上检验这一方法。<a href="{{ '/zh/research/chemistry-literature-synthesis/' | relative_url }}">AskChem</a> 则关注化学文献中的结论与证据，帮助读者检索研究发现、追溯原始出处。</p>
+      <li><strong>模型推理与化学文献检索</strong>
+        <p>我研究如何让模型从解题步骤中学习。<a href="{{ '/zh/research/flow-matching-reasoning/' | relative_url }}">ReasonFlow</a> 利用中间推理步骤训练流匹配模型，并在算术、逻辑和化学任务上评估模型表现。<a href="{{ '/zh/research/chemistry-literature-synthesis/' | relative_url }}">AskChem</a> 则将化学文献中的研究结论与原文证据联系起来，帮助研究者检索和核查文献。</p>
       </li>
       <li><strong>不同环境下的分子构象生成</strong>
-        <p>同一个分子在真空、水溶液、蛋白质结合口袋和晶体中，可能呈现不同的三维构象。我研究如何在分子生成模型中考虑这些环境差异。<a href="{{ '/zh/research/molecular-conformations/' | relative_url }}">EVA-Flow</a> 用同一个模型学习不同环境中的构象，探索跨环境训练的作用。</p>
+        <p>同一个分子在真空、水溶液、蛋白质结合口袋和晶体中，可能呈现不同的三维构象。我研究如何在分子生成模型中考虑这些环境差异。<a href="{{ '/zh/research/molecular-conformations/' | relative_url }}">EVA-Flow</a> 用同一个模型生成分子在不同环境中的构象，并检验在一种环境中学到的信息能否帮助预测其他环境中的构象。</p>
       </li>
       <li><strong>反应机理推断与实验设计</strong>
-        <p>如果几种反应机理都能拟合同一组动力学数据，该做什么实验才能区分它们？我结合动力学模拟与实验数据，推断反应路径和速率常数，并设计检验这些机理的实验。正在开发的 <a href="#spark">SPARK</a> 就围绕这一问题展开。</p>
+        <p>如果几种反应机理都能拟合同一组动力学数据，该做什么实验才能区分它们？我正在开发的 <a href="#spark">SPARK</a> 通过动力学模拟分析实验数据，推断反应路径和速率常数，并寻找能够区分不同机理的实验条件。</p>
       </li>
       <li><strong>催化剂与电化学界面设计</strong>
         <p>我用电化学、光谱和动力学实验研究催化剂的活性表面、界面传输和选择性断键，也利用机器学习预测催化剂选择性。相关研究包括<a href="{{ '/zh/research/experimental-electrocatalysis/' | relative_url }}">硫化镍氧还原、无膜燃料电池和介体参与的碳—碳键断裂</a>，以及 <a href="{{ '/zh/research/catalysis-mechanisms/' | relative_url }}">CatScore 不对称催化选择性预测</a>。</p>
@@ -118,7 +117,7 @@ selected_papers:
 
   <section class="section prose" id="guides">
     <h2 class="section-title">研究导读与阅读清单</h2>
-    <p>这里整理了六个研究主题的阅读建议，介绍我的研究和相关领域的工作，并附上论文、代码及演示链接。你可以从感兴趣的问题入手，也可以在各篇导读中切换到英文版。</p>
+    <p>我按六个研究主题整理了这些导读，介绍自己的研究及相关工作，并附上论文、代码和演示链接。每篇导读都从一个具体问题讲起，也提供对应的英文版。</p>
     <ul class="guide-list">
       <li><a href="{{ '/zh/research/flow-matching-reasoning/' | relative_url }}">流匹配与连续潜空间推理</a>：如何利用思维链中的中间步骤监督生成模型？</li>
       <li><a href="{{ '/zh/research/chemistry-language-models/' | relative_url }}">化学大语言模型与分子表示</a>：表示方式如何影响预测的一致性与化学推理？</li>

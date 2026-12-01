@@ -10,7 +10,7 @@ permalink: /zh/research/chemistry-language-models/
 lang: zh-Hans
 helper: false
 translation_key: chemistry-language-models
-reviewed: '2026-11-30'
+reviewed: '2026-12-01'
 ---
 
 根据光谱鉴定分子时，化学家往往先识别若干子结构，再确定完整结构并写出 SMILES 字符串。训练模型解析光谱时，也可以将这些中间的子结构判断作为监督信号。而对于结构已知的分子，还需要考察表示方式的影响：将同一分子分别写成 SMILES 字符串和 IUPAC 名称，模型的预测是否一致？
@@ -21,7 +21,7 @@ reviewed: '2026-11-30'
 
 流匹配在算术、逻辑和化学推理中的共同思路，见[面向推理的流匹配：从思维链中学习连续轨迹]({{ '/zh/research/flow-matching-reasoning/' | relative_url }})。以下以分子结构解析为例，介绍它在化学任务中的应用。
 
-ReasonFlow 利用包含推理步骤的解答训练连续生成模型。训练时，从解答开头起逐步加入后续步骤，由语言模型将各阶段的文本编码为向量。这些向量构成连续轨迹上的锚点，流模型据此学习如何沿轨迹推进。推断时，模型只以问题为条件，从噪声出发，按照学到的流到达轨迹终点，再解码得到答案。这样便可将训练阶段的思维链监督用于潜空间推理，推断时无需提供推理过程。[Yan 等，*ReasonFlow: Flow Matching that Thinks Step by Step*，Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.2268/)
+ReasonFlow 利用包含推理步骤的解答训练连续生成模型。训练时，每加入一个解题步骤，语言模型就将截至该步骤的全部解答文本编码为一个向量。这些向量构成连续轨迹上的锚点，流模型据此学习如何沿轨迹推进。推断时，模型只以问题为条件，从噪声出发，按照学到的流到达轨迹终点，再解码得到答案。这样便可将训练阶段的思维链监督用于潜空间推理，推断时无需提供推理过程。[Yan 等，*ReasonFlow: Flow Matching that Thinks Step by Step*，Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.2268/)
 
 **MolPuzzle** 要求模型根据光谱推断分子结构，训练数据中的推理过程包含对子结构的指认。在论文报告的单一随机种子实验中，ReasonFlow 对 19.5% 的测试样本生成了与参考答案一致的 SMILES。仅用问题和最终答案训练的流模型达到 14.0%，训练时要求输出推理步骤的语言模型则达到 24.6%。这些分数衡量最终结构的预测结果。若要进一步评价化学解释的质量，还需要核查推理过程中对子结构的指认。论文也评估了逆合成、反应机理、算术和逻辑推导任务。[ReasonFlow，表 1](https://aclanthology.org/2026.findings-emnlp.2268.pdf#page=6) · [代码与 GSM8K 复现说明](https://github.com/bingyan4science/reasonflow)
 

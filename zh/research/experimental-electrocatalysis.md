@@ -10,12 +10,12 @@ lang: zh-Hans
 helper: false
 translation_key: experimental-electrocatalysis
 permalink: /zh/research/experimental-electrocatalysis/
-reviewed: '2026-11-30'
+reviewed: '2026-12-01'
 ---
 
 电极电流受多种因素影响，包括与电解液接触的表面积、反应时存在的活性位点，以及反应物向这些位点的传质过程。厘清各因素的贡献，才能合理比较催化剂性能，并设计有利于目标反应的界面。
 
-本指南介绍我在 MIT 开展实验研究的六篇论文，其中博士期间与 Yogesh Surendranath 合作，博士后期间与 Yuriy Román-Leshkov 合作。研究内容涵盖电化学表面积的测量，以及利用催化剂选择性和氧化还原介体调控化学转化。
+这里介绍我在 MIT 从事实验研究期间发表的六篇论文。博士期间，我与 Yogesh Surendranath 合作，博士后期间则与 Yuriy Román-Leshkov 合作。这些工作涉及电化学表面积测量，以及如何利用催化剂的选择性和氧化还原介体调控反应。
 
 ## 如何减少离子转移对电化学表面积测量的干扰？ {#ecsa}
 

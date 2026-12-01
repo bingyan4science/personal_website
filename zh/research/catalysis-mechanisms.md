@@ -10,7 +10,7 @@ lang: zh-Hans
 helper: false
 translation_key: catalysis-mechanisms
 permalink: /zh/research/catalysis-mechanisms/
-reviewed: '2026-11-30'
+reviewed: '2026-12-01'
 ---
 
 不同的反应机理可能给出相同的电流或周转速率预测。要区分这些机理，就需要寻找预测结果存在差异、又能通过实验测定的物理量。例如，在铂上的析氢反应中，可以测量吸附氢的表面覆盖度。在热催化 CO 氧化中，则可以考察温度升高后表面还保留了多少吸附态 CO。
@@ -51,4 +51,4 @@ Wesley、Román-Leshkov 和 Surendranath 以碳载铂催化的乙烯加氢为例
 
 ## 如何评价候选不对称催化剂的选择性？
 
-在烯烃不对称加氢中，一个实际问题是：对于给定底物，应优先测试哪种催化剂？CatScore 根据反应物和候选催化剂预测产物选择性。Yan 和 Cho 报告，在以反应实例为单位的评估中，预测选择性与实验选择性的 Spearman 秩相关系数为 0.84。将这一评估方法用于其他催化剂体系时，需要先明确所要预测的选择性指标，并将模型此前未见过的配体骨架留作评估。[CatScore 论文](https://doi.org/10.1039/D4DD00114A) · [CatScore 代码与数据](https://github.com/bingyan4science/CatScore)
+在烯烃不对称加氢中，一个实际问题是：对于给定底物，应优先测试哪种催化剂？CatScore 根据反应物和候选催化剂预测产物选择性。Yan 和 Cho 报告，在以反应实例为单位的评估中，预测选择性与实验选择性的 Spearman 秩相关系数为 0.84。将这一评估方法用于其他催化剂体系时，需要先明确要预测哪种选择性，再用训练数据中未出现过的配体骨架进行评估。[CatScore 论文](https://doi.org/10.1039/D4DD00114A) · [CatScore 代码与数据](https://github.com/bingyan4science/CatScore)

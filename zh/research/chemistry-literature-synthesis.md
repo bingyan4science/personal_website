@@ -10,14 +10,14 @@ lang: zh-Hans
 helper: false
 translation_key: chemistry-literature-synthesis
 permalink: /zh/research/chemistry-literature-synthesis/
-reviewed: '2026-11-30'
+reviewed: '2026-12-01'
 ---
 
 假设一篇综述提到，硫化镍在氧还原过程中会发生重构。要在自己的论文中引用这一结果，首先需要弄清几个问题：实验用的是哪一种硫化镍，采用了什么电解液，重构后的表面又是如何鉴定的。只有了解这些细节，才能判断实验结果支持的结论仅适用于某一种材料，还是可以推广到更广泛的一类催化剂。
 
 ## 从研究结论追溯实验依据
 
-AskChem 支持跨论文检索化学研究中的具体发现。系统提取的每项研究发现都附有来源论文的 DOI，以及支持该发现的原文摘录或证据所在位置。例如，可以检索 *nickel sulfide surface restructuring during oxygen reduction*（氧还原过程中硫化镍的表面重构）。在这项原始研究中，研究者结合光谱和显微表征，鉴定出 Ni₃S₂ 表面存在一层名义组成为 NiS 的薄膜。关于活性镍位点配位方式的判断，则来自计算。综述可以引用同一篇论文来讨论这两点，但需要分别说明，哪些判断来自实验，哪些来自计算。[AskChem](https://askchem.org/) · [AskChem 系统论文](https://aclanthology.org/2026.emnlp-demos.69/) · [硫化镍研究](https://doi.org/10.1016/j.joule.2017.08.020) · [机理证据指南]({{ '/zh/research/catalysis-mechanisms/' | relative_url }})
+AskChem 支持跨论文检索化学研究中的具体发现。系统会为提取出的每项研究结论标注来源论文的 DOI，并附上原文摘录或注明证据在文中的位置。例如，可以检索 *nickel sulfide surface restructuring during oxygen reduction*（氧还原过程中硫化镍的表面重构）。在这项原始研究中，研究者结合光谱和显微表征，鉴定出 Ni₃S₂ 表面存在一层名义组成为 NiS 的薄膜。关于活性镍位点配位方式的判断，则来自计算。综述可以引用同一篇论文来讨论这两点，但需要分别说明，哪些判断来自实验，哪些来自计算。[AskChem](https://askchem.org/) · [AskChem 系统论文](https://aclanthology.org/2026.emnlp-demos.69/) · [硫化镍研究](https://doi.org/10.1016/j.joule.2017.08.020) · [机理证据指南]({{ '/zh/research/catalysis-mechanisms/' | relative_url }})
 
 ## 沿参考文献查找原始研究，比较不同实验
 
