@@ -1,6 +1,8 @@
 ---
 layout: page
 title: Publications
+lang: en
+translation_key: publications
 permalink: /papers/
 weight: 4
 show: 1
@@ -15,27 +17,5 @@ description: Publications by Bing Yan in AI + Chemistry, machine learning, and e
     <a href="https://scholar.google.com/citations?user=337w9-V_WxIC&hl=en" target="_blank" rel="noopener">Google Scholar</a>.
   </p>
 
-  <ul class="pub-list">
-    {% assign guides = site.pages | where: "layout", "research-guide" | where: "lang", "en" %}
-    {% for paper in site.data.papers.papers %}
-    <li class="pub">
-      {% if paper.image %}
-      <a class="pub-thumb" href="{{ paper.url | default: paper.pdf }}" target="_blank" rel="noopener">
-        <img src="{{ paper.image | relative_url }}" alt="Figure from “{{ paper.title }}”" loading="lazy">
-      </a>
-      {% endif %}
-      <div class="pub-body">
-        <a class="pub-title" href="{{ paper.url | default: paper.pdf }}" target="_blank" rel="noopener">{{ paper.title }}</a>
-        <p class="pub-authors">{{ paper.authors | replace: "Bing Yan", "<strong>Bing Yan</strong>" }}</p>
-        {% if paper.contribution_note %}<p class="pub-authors">{{ paper.contribution_note }}</p>{% endif %}
-        {% if paper.conference %}<p class="pub-venue">{{ paper.conference }}</p>{% endif %}
-        {% if paper.guide %}
-        {% assign guide_url = '/research/' | append: paper.guide | append: '/' %}
-        {% assign guide = guides | where: "url", guide_url | first %}
-        <p class="pub-guide"><a href="{{ guide_url | relative_url }}{% if paper.guide_anchor %}#{{ paper.guide_anchor | escape }}{% endif %}">Reading guide · {{ paper.guide_label | default: guide.title | escape }}</a></p>
-        {% endif %}
-      </div>
-    </li>
-    {% endfor %}
-  </ul>
+  {% include publication-list.html %}
 </section>

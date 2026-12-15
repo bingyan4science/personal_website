@@ -76,6 +76,7 @@ papers:
     - title: "Adjoint Sampling: Highly Scalable Diffusion Samplers via Adjoint Matching"
       authors: Aaron J Havens<sup>*</sup>, Benjamin Kurt Miller<sup>*</sup>, Bing Yan<sup>*</sup>, Carles Domingo-Enrich, Anuroop Sriram, Daniel S. Levine, Brandon M Wood, Bin Hu, Brandon Amos, Brian Karrer, Xiang Fu<sup>*</sup>, Guan-Horng Liu<sup>*</sup>, Ricky T. Q. Chen<sup>*</sup>
       contribution_note: "* Core contributors"
+      contribution_note_zh: "* 核心贡献者"
       url: https://proceedings.mlr.press/v267/havens25a.html
       guide: molecular-conformations
       conference: ICML 2025

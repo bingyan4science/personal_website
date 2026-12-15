@@ -14,41 +14,46 @@
     <a class="brand" href="{{ '/' | relative_url }}">Bing Yan</a>
     {% endif %}
 
+    <details class="language-menu" translate="no">
+      {% if page.lang == 'zh-Hans' %}
+      <summary aria-label="网站语言，中文">中文</summary>
+      {% else %}
+      <summary aria-label="Language, English">English</summary>
+      {% endif %}
+      <ul>
+        <li><a href="{{ english_url | relative_url }}" lang="en" hreflang="en"{% unless page.lang == 'zh-Hans' %} aria-current="page"{% endunless %}>English</a></li>
+        <li><a href="{{ chinese_url | relative_url }}" lang="zh-Hans" hreflang="zh-Hans"{% if page.lang == 'zh-Hans' %} aria-current="page"{% endif %}>中文</a></li>
+      </ul>
+    </details>
+
     <input type="checkbox" id="nav-toggle" class="nav-toggle">
-    <label for="nav-toggle" class="nav-burger" aria-label="{% if page.lang == 'zh-Hans' %}切换导航菜单{% else %}Toggle navigation menu{% endif %}" role="button" tabindex="0">
+    <label for="nav-toggle" class="nav-burger" aria-label="{% if page.lang == 'zh-Hans' %}切换导航菜单{% else %}Toggle navigation menu{% endif %}" role="button" tabindex="0" aria-controls="primary-nav" aria-expanded="false">
       <span></span><span></span><span></span>
     </label>
 
-    <nav class="site-nav" aria-label="{% if page.lang == 'zh-Hans' %}主导航{% else %}Primary{% endif %}">
+    <nav id="primary-nav" class="site-nav" aria-label="{% if page.lang == 'zh-Hans' %}主导航{% else %}Primary{% endif %}">
       {% if page.lang == 'zh-Hans' %}
       <a href="{{ '/zh/' | relative_url }}#research">研究方向</a>
       <a href="{{ '/zh/' | relative_url }}#publications">代表论文</a>
       <a href="{{ '/zh/research/' | relative_url }}">研究导读</a>
+      <a href="{{ '/zh/papers/' | relative_url }}">论文列表</a>
       <a href="{{ '/cv/Bing_Yan_CV.pdf' | relative_url }}">简历</a>
-      <a href="{{ english_url | relative_url }}" lang="en" hreflang="en">English</a>
       {% else %}
       <a href="{{ "/" | relative_url }}">Home</a>
       <a href="{{ "/research/" | relative_url }}">Research</a>
       <a href="{{ "/papers/" | relative_url }}">Publications</a>
       <a href="{{ "/cv/Bing_Yan_CV.pdf" | relative_url }}">CV</a>
       <a href="mailto:{{ site.email }}">Contact</a>
-      <a href="{{ chinese_url | relative_url }}" lang="zh-Hans" hreflang="zh-Hans">中文</a>
       {% endif %}
     </nav>
   </div>
 </header>
-<script>
-  (function () {
-    var toggle = document.getElementById('nav-toggle');
-    var button = document.querySelector('.nav-burger');
-    button.addEventListener('keydown', function (event) {
-      if (event.key === 'Enter' || event.key === ' ') {
-        event.preventDefault();
-        toggle.checked = !toggle.checked;
-      }
-    });
-    document.querySelectorAll('.site-nav a').forEach(function (link) {
-      link.addEventListener('click', function () { toggle.checked = false; });
-    });
-  }());
-</script>
+{% if page.translation_key == 'home' and page.lang == 'en' %}
+<aside class="language-suggestion" aria-label="Language" hidden>
+  <div class="container">
+    <a href="{{ chinese_url | relative_url }}" lang="zh-Hans" hreflang="zh-Hans" translate="no">阅读中文版</a>
+    <button type="button">Continue in English</button>
+  </div>
+</aside>
+{% endif %}
+<script src="{{ '/js/navigation.js' | relative_url }}" defer></script>

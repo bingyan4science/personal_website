@@ -1,0 +1,31 @@
+{% assign guides = site.pages | where: "layout", "research-guide" | where: "lang", page.lang %}
+<ul class="pub-list">
+  {% for paper in site.data.papers.papers %}
+  {% assign paper_url = paper.url | default: paper.pdf %}
+  <li class="pub">
+    {% if paper.image %}
+    <a class="pub-thumb" href="{{ paper_url }}" target="_blank" rel="noopener">
+      <img src="{{ paper.image | relative_url }}" alt="{% if page.lang == 'zh-Hans' %}论文插图《{{ paper.title | escape }}》{% else %}Figure from “{{ paper.title | escape }}”{% endif %}" loading="lazy">
+    </a>
+    {% endif %}
+    <div class="pub-body">
+      <a class="pub-title" lang="en" href="{{ paper_url }}" target="_blank" rel="noopener">{{ paper.title | escape }}</a>
+      <p class="pub-authors" lang="en">{{ paper.authors | replace: "Bing Yan", "<strong>Bing Yan</strong>" }}</p>
+      {% if paper.contribution_note %}
+      <p class="pub-authors">{% if page.lang == 'zh-Hans' %}{{ paper.contribution_note_zh | default: paper.contribution_note }}{% else %}{{ paper.contribution_note }}{% endif %}</p>
+      {% endif %}
+      {% if paper.conference %}<p class="pub-venue" lang="en">{{ paper.conference }}</p>{% endif %}
+      {% if paper.guide %}
+      {% assign guide = guides | where: "translation_key", paper.guide | first %}
+      {% if guide %}
+      <p class="pub-guide">
+        <a href="{{ guide.url | relative_url }}{% if paper.guide_anchor %}#{{ paper.guide_anchor | escape }}{% endif %}">
+          {% if page.lang == 'zh-Hans' %}研究导读 · {{ guide.title | escape }}{% else %}Reading guide · {{ paper.guide_label | default: guide.title | escape }}{% endif %}
+        </a>
+      </p>
+      {% endif %}
+      {% endif %}
+    </div>
+  </li>
+  {% endfor %}
+</ul>
