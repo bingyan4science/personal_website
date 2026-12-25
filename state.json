@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "revision": "d6c4242af8d3ac2d85c8fd1d2e151b9d84e80206",
+  "revision": "36ea0f3c8c0c20ff643330bd74f9cee4c45bf809",
   "hashes": {
-    "https://bingyan.me/": "9d5f5a41d164e69c4c18defff131f857d4989165641cfb76e4549ead6bd5b705",
+    "https://bingyan.me/": "70b6d7f4f6f0a74489c3fc66636face906d8beab7b2a81a5256f6df8cca20de7",
     "https://bingyan.me/catalyst-design.pdf": "20acb68774b3fea2fd24c463c8615aeef0efb8d5cf1bcd3ae60b7ab0811dce21",
     "https://bingyan.me/papers/": "cb1baf4b29041f86e8f5955cdf47ec92555fa75a1296a92bc10ca3a764385510",
     "https://bingyan.me/research-statement.pdf": "bd57f1e1f569c7da5a5ad37785fa6ab5aa1c7f54fc2a08053a042442dc4eaa5f",
@@ -14,7 +14,7 @@
     "https://bingyan.me/research/flow-matching-reasoning/": "bbba650bb2aedbef9c84ed40a9ed13492ccc6697d076cca8e2ecf207c01ac102",
     "https://bingyan.me/research/molecular-conformations/": "1ec4c350c4473236e5f0fb2a15b30d384976a853cda5f38d3259ed47de15a345",
     "https://bingyan.me/spark.pdf": "9f0c5d8169fcad52f3cfb9813aa2f743121ad376e0d0f91fae59e528737573b9",
-    "https://bingyan.me/zh/": "d4f00209295ea5e66829a60f13a8d6412cbe1a673db1a179ff6889c6b8abbba3",
+    "https://bingyan.me/zh/": "b646c093378038fe722aa85be8b74928c34c84d2fef2c52b9bb434a3928327a8",
     "https://bingyan.me/zh/papers/": "87ccf98fa540e7afc54ede93d8bc7aee119711d3a420748a616677715a1a5b57",
     "https://bingyan.me/zh/research/": "e4103a8fa1e6876e0cb4b6695eb0cb365fcbf9a28323caa4a75608c726a6b12a",
     "https://bingyan.me/zh/research/catalysis-mechanisms/": "a2b44576c313dbe6866cae50c8d6c0888277261a46a10556546a4ff84ed5a2aa",
@@ -24,26 +24,10 @@
     "https://bingyan.me/zh/research/flow-matching-reasoning/": "62f39b9d394f7e90daf6f0165a31231ab3deb44151ee1719863018abb704b15a",
     "https://bingyan.me/zh/research/molecular-conformations/": "dc0ced0cb6d58470003b15295e92976fd4d32ebb434750700767a9c8a9a46a03"
   },
-  "checked_at": "2026-12-25T04:59:43.019966+00:00",
+  "checked_at": "2026-12-25T05:32:24.003238+00:00",
   "submitted_urls": [
     "https://bingyan.me/",
-    "https://bingyan.me/catalyst-design.pdf",
-    "https://bingyan.me/research-statement.pdf",
-    "https://bingyan.me/research/",
-    "https://bingyan.me/research/catalysis-mechanisms/",
-    "https://bingyan.me/research/chemistry-language-models/",
-    "https://bingyan.me/research/chemistry-literature-synthesis/",
-    "https://bingyan.me/research/experimental-electrocatalysis/",
-    "https://bingyan.me/research/flow-matching-reasoning/",
-    "https://bingyan.me/research/molecular-conformations/",
-    "https://bingyan.me/zh/",
-    "https://bingyan.me/zh/research/",
-    "https://bingyan.me/zh/research/catalysis-mechanisms/",
-    "https://bingyan.me/zh/research/chemistry-language-models/",
-    "https://bingyan.me/zh/research/chemistry-literature-synthesis/",
-    "https://bingyan.me/zh/research/experimental-electrocatalysis/",
-    "https://bingyan.me/zh/research/flow-matching-reasoning/",
-    "https://bingyan.me/zh/research/molecular-conformations/"
+    "https://bingyan.me/zh/"
   ],
   "response_status": 200
 }
