@@ -16,6 +16,8 @@ reviewed: '2026-12-01'
     <p>参考文献保留论文的原始标题、作者和链接，方便检索与引用。在页面顶部的语言菜单中选择 English 即可阅读对应的英文版。</p>
   </header>
 
+  {% include research-statements.html level="2" %}
+
   <div class="guide-directory">
     {% assign guides = site.pages | where: "layout", "research-guide" | where: "lang", "zh-Hans" | sort: "guide_order" %}
     {% for guide in guides %}

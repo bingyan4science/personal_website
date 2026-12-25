@@ -379,6 +379,12 @@ main { display: block; }
 .prose p { margin: 0 0 1rem; }
 .prose a { font-weight: 500; }
 
+.research-statements { margin-block: 1.25rem; }
+.research-statements h2, .research-statements h3 { font-size: 1.15rem; margin-bottom: .4rem; }
+.research-statements ul { margin: 0; padding-left: 1.25rem; }
+.research-statements li + li { margin-top: .3rem; }
+.research-statements small { color: var(--muted); white-space: nowrap; margin-left: .35rem; }
+
 .areas {
   list-style: none;
   margin: 0;

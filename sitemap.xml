@@ -14,4 +14,9 @@ permalink: /sitemap.xml
   <url>
     <loc>{{ '/spark.pdf' | absolute_url | xml_escape }}</loc>
   </url>
+  {% for statement in site.data.research_statements %}
+  <url>
+    <loc>{{ statement.url | absolute_url | xml_escape }}</loc>
+  </url>
+  {% endfor %}
 </urlset>

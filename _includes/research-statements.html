@@ -1,0 +1,11 @@
+<div class="research-statements">
+  <h{{ include.level }}>{% if page.lang == 'zh-Hans' %}研究计划{% else %}Research statements{% endif %}</h{{ include.level }}>
+  <ul>
+    {% for statement in site.data.research_statements %}
+    <li>
+      <a href="{{ statement.url | relative_url }}" type="application/pdf" lang="en" hreflang="en">{{ statement.title | escape }}</a>
+      <small>{% if page.lang == 'zh-Hans' %}英文 PDF · {{ statement.pages }} 页{% else %}PDF · {{ statement.pages }} pages{% endif %}</small>
+    </li>
+    {% endfor %}
+  </ul>
+</div>

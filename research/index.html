@@ -13,6 +13,8 @@ translation_key: research
     <p>I develop learning methods that use reasoning steps and experimental evidence, and study how molecular structure and environment shape chemical reactivity. These guides pair my papers with work by colleagues from MIT, NYU, Meta FAIR, and the wider field. Each starts with a question, from how flow matching can learn from worked solutions to which experiment supports a claim about a catalyst.</p>
   </header>
 
+  {% include research-statements.html level="2" %}
+
   <div class="guide-directory">
     {% assign guides = site.pages | where: "layout", "research-guide" | where: "lang", "en" | sort: "guide_order" %}
     {% for guide in guides %}
